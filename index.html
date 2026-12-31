@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>কচুয়া কারিগর পাড়া</title>
+<meta name="description" content="কচুয়া কারিগর পাড়ার যুব সংঘ, জামে মসজিদ, আবহাওয়া ও সভাপতির ওয়েবসাইট এক জায়গায়।">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav aria-label="প্রধান মেনু">
+  <div class="bar">
+    <a class="brand" href="#"><img src="images/logo.jpg" alt="সংঘের লোগো"><span class="brandname"><span data-bn="কচুয়া কারিগর পাড়া" data-en="Kachua Karigor Para">কচুয়া কারিগর পাড়া</span><span data-bn="সমাজ কল্যাণ যুব সংঘ" data-en="Social Welfare Youth Club">সমাজ কল্যাণ যুব সংঘ</span></span></a>
+    <div class="lang" role="group" aria-label="Language"><button data-lang="bn" aria-pressed="true">বাংলা</button><button data-lang="en" aria-pressed="false">English</button></div>
+    <button id="toggle" aria-expanded="false" aria-controls="menu">☰ মেনু</button>
+    <ul id="menu">
+      <li><a href="#">হোম</a></li>
+      <li><a href="https://kachua-karigorpara.github.io/youth-organization/" target="_blank" rel="noopener">যুব সংঘ</a></li>
+      <li><a href="https://kachua-karigorpara.github.io/mosque-donation-fund/" target="_blank" rel="noopener">মসজিদ তহবিল</a></li>
+      <li><a href="https://kachua-karigorpara.github.io/weather/?lang=bn" target="_blank" rel="noopener">আবহাওয়া</a></li>
+      <li><a href="https://kachua-karigorpara.github.io/nasir-uddin/" target="_blank" rel="noopener">সভাপতি</a></li>
+      <li><a href="https://kachua-karigorpara.github.io/majnul-haque/" target="_blank" rel="noopener">পেশ ইমাম</a></li>
+      <li><a href="#learn">শিক্ষা</a></li>
+      <li class="more"><details><summary>আরও</summary><ul><li><a href="https://kachua-karigorpara.github.io/eidgah/" target="_blank" rel="noopener">ঈদগাহ</a></li><li><a href="https://kachua-karigorpara.github.io/koborstan/" target="_blank" rel="noopener">কবরস্থান</a></li><li><a href="https://kachua-karigorpara.github.io/village/" target="_blank" rel="noopener">গ্রাম</a></li><li><a href="https://kachua-karigorpara.github.io/ariful/" target="_blank" rel="noopener">আরিফুল ইসলাম</a></li><li><a href="https://kachua-karigorpara.github.io/furkan/" target="_blank" rel="noopener">মাহামুদা ট্রেডার্স</a></li></ul></details></li>
+    </ul>
+  </div>
+</nav>
+<header>
+  <h1 data-bn="কচুয়া কারিগর পাড়া, সালামপুর, লালপুর, নাটোর।" data-en="Kachua Karigor Para, Salampur, Lalpur, Natore.">কচুয়া কারিগর পাড়া, সালামপুর, লালপুর, নাটোর।</h1>
+</header>
+<main>
+  <div class="grid" id="grid"></div>
+  <h2 class="section" id="learn">শিক্ষা ও ওয়েব ডেভেলপার</h2>
+  <div class="grid" id="learnGrid"></div>
+</main>
+<section class="live" id="live">
+  <h2 class="section">লাইভ ভিউ</h2>
+  <p class="note">এখানে ম্যাপ দেখা না গেলে নিচের বোতামে চাপ দিয়ে মূল সাইটে দেখুন।</p>
+  <div class="live-grid">
+    <article class="live-box">
+      <h3>লাইভ ফ্লাইট ট্র্যাকার</h3>
+      <iframe src="https://www.flightradar24.com/23.74,90.38/6" title="লাইভ ফ্লাইট ট্র্যাকার" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <a class="btn" href="https://www.flightradar24.com/23.74,90.38/6" target="_blank" rel="noopener">ফ্লাইট ম্যাপ খুলুন</a>
+    </article>
+    <article class="live-box">
+      <h3>ট্রেন কোথায়</h3>
+      <div class="poster">
+        <a href="https://trainkothay.com/" target="_blank" rel="noopener"><img src="images/train-poster.jpg" alt="TrainKothay" loading="lazy"></a>
+        <span data-bn="নমুনা ছবি, লাইভ নয়" data-en="Sample picture, not live">নমুনা ছবি, লাইভ নয়</span>
+        <a class="btn" href="https://trainkothay.com/" target="_blank" rel="noopener" data-bn="▶ লাইভ দেখুন" data-en="▶ View live">▶ লাইভ দেখুন</a>
+      </div>
+      <a class="btn" href="https://trainkothay.com/" target="_blank" rel="noopener">ট্রেনের অবস্থান দেখুন</a>
+    </article>
+    <article class="live-box wide">
+      <h3 data-bn="রেল লাইন ম্যাপ" data-en="Railway line map">রেল লাইন ম্যাপ</h3>
+      <iframe src="https://www.openrailwaymap.org/?style=standard&amp;lat=23.74&amp;lon=90.38&amp;zoom=7" title="OpenRailwayMap" loading="lazy"></iframe>
+      <a class="btn" href="https://www.openrailwaymap.org/?style=standard&amp;lat=23.74&amp;lon=90.38&amp;zoom=7" target="_blank" rel="noopener" data-bn="রেল ম্যাপ খুলুন" data-en="Open railway map">রেল ম্যাপ খুলুন</a>
+    </article>
+  </div>
+</section>
+<section class="live" id="news">
+  <h2 class="section" data-bn="লাইভ খবর" data-en="Live news">লাইভ খবর</h2>
+  <div class="news-grid">
+    <figure>
+      <button type="button" class="play" data-video="oMEN4rhz-Zc"><img src="https://i.ytimg.com/vi/oMEN4rhz-Zc/hqdefault.jpg" alt="Jamuna TV" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="যমুনা টিভি" data-en="Jamuna TV">যমুনা টিভি</b> · <a href="https://www.youtube.com/watch?v=oMEN4rhz-Zc" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="n7eQejkXbnM"><img src="https://i.ytimg.com/vi/n7eQejkXbnM/hqdefault.jpg" alt="Al Arabiya" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="আল আরাবিয়া" data-en="Al Arabiya">আল আরাবিয়া</b> · <a href="https://www.youtube.com/watch?v=n7eQejkXbnM" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="au8t81S0tag"><img src="https://i.ytimg.com/vi/au8t81S0tag/hqdefault.jpg" alt="Al Hadath" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="আল হাদাথ" data-en="Al Hadath">আল হাদাথ</b> · <a href="https://www.youtube.com/watch?v=au8t81S0tag" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="gCNeDWCI0vo"><img src="https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg" alt="Al Jazeera English" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="আল জাজিরা ইংরেজি" data-en="Al Jazeera English">আল জাজিরা ইংরেজি</b> · <a href="https://www.youtube.com/watch?v=gCNeDWCI0vo" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="bNyUyrR0PHo"><img src="https://i.ytimg.com/vi/bNyUyrR0PHo/hqdefault.jpg" alt="Al Jazeera Arabic" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="আল জাজিরা আরবি" data-en="Al Jazeera Arabic">আল জাজিরা আরবি</b> · <a href="https://www.youtube.com/watch?v=bNyUyrR0PHo" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="GotlA1KKWoo"><img src="https://i.ytimg.com/vi/GotlA1KKWoo/hqdefault.jpg" alt="CNN" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="সিএনএন" data-en="CNN">সিএনএন</b> · <a href="https://www.youtube.com/watch?v=GotlA1KKWoo" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="vOTiJkg1voo"><img src="https://i.ytimg.com/vi/vOTiJkg1voo/hqdefault.jpg" alt="Australia: ABC News" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="অস্ট্রেলিয়া: ABC News" data-en="Australia: ABC News">অস্ট্রেলিয়া: ABC News</b> · <a href="https://www.youtube.com/watch?v=vOTiJkg1voo" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="Gd66yq0Qy8Q"><img src="https://i.ytimg.com/vi/Gd66yq0Qy8Q/hqdefault.jpg" alt="Live TV 9" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="SOMOY TV LIVE | সময় টিভি লাইভ" data-en="SOMOY TV LIVE">SOMOY TV LIVE | সময় টিভি লাইভ</b> · <a href="https://www.youtube.com/watch?v=Gd66yq0Qy8Q" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="k52kuN83l6Q"><img src="https://i.ytimg.com/vi/k52kuN83l6Q/hqdefault.jpg" alt="Live TV 10" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="NEWS24 সরাসরি সম্প্রচার" data-en="NEWS24 Live">NEWS24 সরাসরি সম্প্রচার</b> · <a href="https://www.youtube.com/watch?v=k52kuN83l6Q" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="play" data-video="AoKXJKUimdM"><img src="https://i.ytimg.com/vi/AoKXJKUimdM/hqdefault.jpg" alt="Live TV 11" loading="lazy" onerror="this.remove()"><span>▶</span></button>
+      <figcaption><b data-bn="ইনডিপেনডেন্ট টিভি লাইভ" data-en="Independent TV Live">ইনডিপেনডেন্ট টিভি লাইভ</b> · <a href="https://www.youtube.com/watch?v=AoKXJKUimdM" target="_blank" rel="noopener" data-bn="ইউটিউবে দেখুন" data-en="Watch on YouTube">ইউটিউবে দেখুন</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="live" id="fbnews">
+  <h2 class="section" data-bn="ফেসবুক খবর" data-en="Facebook news">ফেসবুক খবর</h2>
+  <p class="webnote" data-bn="কোনো বক্স ফাঁকা থাকলে নিচের বোতাম দিয়ে পেজটি খুলুন।" data-en="If a box is blank, use the button below it to open the page.">কোনো বক্স ফাঁকা থাকলে নিচের বোতাম দিয়ে পেজটি খুলুন।</p>
+  <div class="fbgrid">
+    <article class="fbcard">
+      <h3 data-bn="লালপুর লাইভ" data-en="Lalpur Live">লালপুর লাইভ</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FLalpurLive&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Lalpur Live" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/LalpurLive" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="বিএনপি" data-en="BNP">বিএনপি</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fbnpbd.org&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="BNP" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/bnpbd.org" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ডিএমপি ঢাকা" data-en="DMP Dhaka">ডিএমপি ঢাকা</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fdmpdhaka&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="DMP Dhaka" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/dmpdhaka" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ফারজানা শারমিন পুতুল" data-en="Farzana Sharmin Putul">ফারজানা শারমিন পুতুল</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FFarzana.Sharmin.Putul&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Farzana Sharmin Putul" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/Farzana.Sharmin.Putul" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ফেসবুক পেজ ৫" data-en="Facebook page 5">ফেসবুক পেজ ৫</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61572142768839&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Facebook page 5" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/profile.php?id=61572142768839" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard short">
+      <h3 data-bn="Md Pappu" data-en="Md Pappu">Md Pappu</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61576602120708&amp;tabs=timeline&amp;width=340&amp;height=130&amp;adapt_container_width=true" title="Md Pappu" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p data-bn="এই পেজের পোস্ট এখানে দেখা যায় না। পোস্ট দেখতে পেজটি খুলুন।" data-en="Posts from this page do not show here. Open the page to see them.">এই পেজের পোস্ট এখানে দেখা যায় না। পোস্ট দেখতে পেজটি খুলুন।</p>
+      <a class="btn" href="https://www.facebook.com/profile.php?id=61576602120708" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="মুক্ত ভয়েস" data-en="Mukto Voice">মুক্ত ভয়েস</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmuktovoice001&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Mukto Voice" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/muktovoice001" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="জেলা প্রশাসক, নাটোর" data-en="DC Natore">জেলা প্রশাসক, নাটোর</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fdc.natore.2024&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="DC Natore" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/dc.natore.2024" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="রাজশাহী নিউজ" data-en="Rajshahi News">রাজশাহী নিউজ</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Frajshahinewspage&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Rajshahi News" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/rajshahinewspage" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ঢাকা স্ট্রিম" data-en="Dhaka Stream">ঢাকা স্ট্রিম</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fdhakastreamfb&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Dhaka Stream" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/dhakastreamfb" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="নিউজ ঢাকা" data-en="News Dhaka">নিউজ ঢাকা</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fnewsdhakaofficial&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="News Dhaka" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/newsdhakaofficial" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="বিএনপি ৭৮" data-en="BNP 78">বিএনপি ৭৮</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fbnpbd78&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="BNP 78" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/bnpbd78" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ইউএনও লালপুর" data-en="UNO Lalpur">ইউএনও লালপুর</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Funo.lalpur.1&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="UNO Lalpur" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/uno.lalpur.1" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ফেসবুক পেজ" data-en="Facebook page">ফেসবুক পেজ</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61586826482604&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Facebook page" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/profile.php?id=61586826482604" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="লালপুর আপডেট" data-en="Lalpur Update">লালপুর আপডেট</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FLalpurUpdate&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Lalpur Update" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/LalpurUpdate" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="শায়খ আহমাদুল্লাহ" data-en="Shaykh Ahmadullah">শায়খ আহমাদুল্লাহ</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fsheikhahmadullahofficial&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Shaykh Ahmadullah" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/sheikhahmadullahofficial" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="আস-সুন্নাহ ফাউন্ডেশন" data-en="As-Sunnah Foundation">আস-সুন্নাহ ফাউন্ডেশন</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fassunnahfoundationbd&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="As-Sunnah Foundation" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/assunnahfoundationbd" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="মিজানুর রহমান আজহারী" data-en="Mizanur Rahman Azhari">মিজানুর রহমান আজহারী</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmizanurrahmanazhariofficial&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Mizanur Rahman Azhari" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/mizanurrahmanazhariofficial" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="Hasanah" data-en="Hasanah">Hasanah</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FHasanah4All&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Hasanah" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/Hasanah4All" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="Hasanah Olympiad" data-en="Hasanah Olympiad">Hasanah Olympiad</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FHasanahOlympiad&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Hasanah Olympiad" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/HasanahOlympiad" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="উপজেলা স্বাস্থ্য কমপ্লেক্স, লালপুর" data-en="Upazila Health Complex, Lalpur">উপজেলা স্বাস্থ্য কমপ্লেক্স, লালপুর</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fuhc.lalpur&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Upazila Health Complex, Lalpur" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/uhc.lalpur" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard short">
+      <h3 data-bn="আনন্দ বাজার" data-en="Anondo Bazar">আনন্দ বাজার</h3>
+      <p data-bn="ফেসবুকে “anondo bazar” খোঁজার ফলাফল দেখুন।" data-en="See Facebook search results for “anondo bazar”.">ফেসবুকে “anondo bazar” খোঁজার ফলাফল দেখুন।</p>
+      <a class="btn" href="https://www.facebook.com/search/top?q=anondo%20bazar" target="_blank" rel="noopener" data-bn="ফেসবুকে খুঁজুন" data-en="Search on Facebook">ফেসবুকে খুঁজুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="জাতীয় নাগরিক পার্টি (এনসিপি)" data-en="National Citizen Party (NCP)">জাতীয় নাগরিক পার্টি (এনসিপি)</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fncpbd25&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="National Citizen Party (NCP)" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/ncpbd25" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ফেসবুক পেজ" data-en="Facebook page">ফেসবুক পেজ</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61583855144858&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Facebook page" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/profile.php?id=61583855144858" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="বাংলাদেশ জামায়াতে ইসলামী" data-en="Bangladesh Jamaat-e-Islami">বাংলাদেশ জামায়াতে ইসলামী</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FBJI.Official&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Bangladesh Jamaat-e-Islami" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/BJI.Official" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="যমুনা টেলিভিশন" data-en="Jamuna Television">যমুনা টেলিভিশন</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FJamunaTelevision&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Jamuna Television" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/JamunaTelevision" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="সময় সংবাদ" data-en="Somoy News">সময় সংবাদ</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fsomoynews.tv&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Somoy News" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/somoynews.tv" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="নিউজ২৪" data-en="News24">নিউজ২৪</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fnews24bd.tv&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="News24" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/news24bd.tv" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ঢাকা ট্রিবিউন" data-en="Dhaka Tribune">ঢাকা ট্রিবিউন</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FDhakaTribune&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Dhaka Tribune" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/DhakaTribune" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="ইনডিপেনডেন্ট টেলিভিশন" data-en="Independent Television">ইনডিপেনডেন্ট টেলিভিশন</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fitvbd24.tv&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Independent Television" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/itvbd24.tv" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="প্রথম আলো" data-en="Prothom Alo">প্রথম আলো</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FDailyProthomAlo&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Prothom Alo" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/DailyProthomAlo" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="দ্য ডেইলি স্টার" data-en="The Daily Star">দ্য ডেইলি স্টার</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FDailyStarNews&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="The Daily Star" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/DailyStarNews" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="সাইবার ক্রাইম, ডিবি-ডিএমপি" data-en="Cyber Crime, DB-DMP">সাইবার ক্রাইম, ডিবি-ডিএমপি</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FCyberCrimeDBDMP&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Cyber Crime, DB-DMP" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/CyberCrimeDBDMP" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="বাংলাদেশ পুলিশ" data-en="Bangladesh Police">বাংলাদেশ পুলিশ</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FBangladeshPoliceOfficialPage&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Bangladesh Police" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/BangladeshPoliceOfficialPage" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+    <article class="fbcard">
+      <h3 data-bn="সাইবার সাপোর্ট, ডিবি" data-en="Cyber Support, DB">সাইবার সাপোর্ট, ডিবি</h3>
+      <iframe data-fb="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fcybersupportdb&amp;tabs=timeline&amp;width=340&amp;height=600&amp;adapt_container_width=true" title="Cyber Support, DB" scrolling="no" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="btn" href="https://www.facebook.com/cybersupportdb" target="_blank" rel="noopener" data-bn="ফেসবুক পেজ খুলুন" data-en="Open Facebook page">ফেসবুক পেজ খুলুন</a>
+    </article>
+  </div>
+</section>
+
+<section class="live" id="saudinews">
+  <h2 class="section" data-bn="সৌদি আরব সংবাদ" data-en="Saudi Arabia news">সৌদি আরব সংবাদ</h2>
+  <p class="webnote" data-bn="কোনো বক্স ফাঁকা থাকলে “নতুন ট্যাবে খুলুন” চাপুন।" data-en="If a box is blank, choose “Open in new tab”.">কোনো বক্স ফাঁকা থাকলে “নতুন ট্যাবে খুলুন” চাপুন।</p>
+  <div class="webgrid">
+    <article class="webbox" style="--c:#0b6b3a">
+      <header><h3 data-bn="স্কাই নিউজ আরাবিয়া" data-en="Sky News Arabia">স্কাই নিউজ আরাবিয়া</h3><a href="https://www.skynewsarabia.com/" target="_blank" rel="noopener" data-bn="নতুন ট্যাবে খুলুন ↗" data-en="Open in new tab ↗">নতুন ট্যাবে খুলুন ↗</a></header>
+      <iframe src="https://www.skynewsarabia.com/" title="Sky News Arabia" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+    </article>
+    <article class="webbox" style="--c:#0b6b3a">
+      <header><h3 data-bn="আরব নিউজ" data-en="Arab News">আরব নিউজ</h3><a href="https://www.arabnews.com/" target="_blank" rel="noopener" data-bn="নতুন ট্যাবে খুলুন ↗" data-en="Open in new tab ↗">নতুন ট্যাবে খুলুন ↗</a></header>
+      <iframe src="https://www.arabnews.com/" title="Arab News" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+    </article>
+  </div>
+  <div class="grid newsgrid saudigrid">
+    <article class="card" style="--accent:#14532d">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%2314532d%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3ESaudi%20Gazette%3C/text%3E%3C/svg%3E" alt="Saudi Gazette"></div>
+      <div class="body">
+        <h3 data-bn="সৌদি গেজেট" data-en="Saudi Gazette">সৌদি গেজেট</h3>
+        <a class="btn" href="https://saudigazette.com.sa/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#8a1c3b">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%238a1c3b%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2212%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3ESky%20News%3A%20Saudi%20Arabia%3C/text%3E%3C/svg%3E" alt="Sky News: Saudi Arabia"></div>
+      <div class="body">
+        <h3 data-bn="স্কাই নিউজ: সৌদি আরব" data-en="Sky News: Saudi Arabia">স্কাই নিউজ: সৌদি আরব</h3>
+        <a class="btn" href="https://news.sky.com/topic/saudi-arabia-5857/1" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#9a5b0b">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%239a5b0b%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2212%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EAl%20Arabiya%20English%3C/text%3E%3C/svg%3E" alt="Al Arabiya English"></div>
+      <div class="body">
+        <h3 data-bn="আল আরাবিয়া ইংরেজি" data-en="Al Arabiya English">আল আরাবিয়া ইংরেজি</h3>
+        <a class="btn" href="https://english.alarabiya.net/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="live" id="hsc">
+  <h2 class="section" data-bn="এইচএসসি ফলাফল" data-en="HSC results">এইচএসসি ফলাফল</h2>
+  <p class="webnote" data-bn="একটি সাইট না খুললে অন্যটি চেষ্টা করুন।" data-en="If one site does not open, try another.">একটি সাইট না খুললে অন্যটি চেষ্টা করুন।</p>
+  <div class="sitegrid">
+    <a class="site" href="https://eduboardresults.gov.bd/" target="_blank" rel="noopener" style="--c:#14532d"><i aria-hidden="true">১</i><span data-bn="ওয়েব বেইজড রেজাল্ট" data-en="Web based results">ওয়েব বেইজড রেজাল্ট</span></a>
+    <a class="site" href="http://www.educationboard.gov.bd/" target="_blank" rel="noopener" style="--c:#14532d"><i aria-hidden="true">২</i><span data-bn="শিক্ষা বোর্ড" data-en="Education Board">শিক্ষা বোর্ড</span></a>
+    <a class="site" href="https://www.educationboardresults.gov.bd/v2/home" target="_blank" rel="noopener" style="--c:#14532d"><i aria-hidden="true">৩</i><span data-bn="বোর্ড রেজাল্ট পোর্টাল" data-en="Board results portal">বোর্ড রেজাল্ট পোর্টাল</span></a>
+  </div>
+</section>
+
+<section class="live" id="emergency">
+  <h2 class="section" data-bn="লালপুর জরুরি নম্বর" data-en="Lalpur emergency numbers">লালপুর জরুরি নম্বর</h2>
+  <p class="webnote" data-bn="কল করতে নম্বরে চাপুন। বিপদে প্রথমে ৯৯৯-এ কল করুন। সরকারি ওয়েবসাইট থেকে সংগৃহীত: ২৯ ডিসেম্বর ২০২৬।" data-en="Tap a number to call. In danger, call 999 first. Collected from government websites on 29 December 2026.">কল করতে নম্বরে চাপুন। বিপদে প্রথমে ৯৯৯-এ কল করুন। সরকারি ওয়েবসাইট থেকে সংগৃহীত: ২৯ ডিসেম্বর ২০২৬।</p>
+  <div class="sitegrid">
+    <a class="site" href="tel:999" style="--c:#b3261e"><i aria-hidden="true">📞</i><span><span data-bn="জাতীয় জরুরি সেবা" data-en="National emergency">জাতীয় জরুরি সেবা</span><br><b data-bn="৯৯৯" data-en="999">৯৯৯</b></span></a>
+    <a class="site" href="tel:01320124678" style="--c:#b3261e"><i aria-hidden="true">📞</i><span><span data-bn="লালপুর থানা (ওসি)" data-en="Lalpur Police Station (OC)">লালপুর থানা (ওসি)</span><br><b data-bn="০১৩২০-১২৪৬৭৮" data-en="01320-124678">০১৩২০-১২৪৬৭৮</b></span></a>
+    <a class="site" href="tel:01901022293" style="--c:#b3261e"><i aria-hidden="true">📞</i><span><span data-bn="লালপুর ফায়ার স্টেশন" data-en="Lalpur Fire Station">লালপুর ফায়ার স্টেশন</span><br><b data-bn="০১৯০১-০২২২৯৩" data-en="01901-022293">০১৯০১-০২২২৯৩</b></span></a>
+    <a class="site" href="tel:01730324681" style="--c:#b3261e"><i aria-hidden="true">📞</i><span><span data-bn="লালপুর হাসপাতাল, জরুরি বিভাগ" data-en="Lalpur Hospital emergency">লালপুর হাসপাতাল, জরুরি বিভাগ</span><br><b data-bn="০১৭৩০-৩২৪৬৮১" data-en="01730-324681">০১৭৩০-৩২৪৬৮১</b></span></a>
+    <a class="site" href="tel:16263" style="--c:#b3261e"><i aria-hidden="true">📞</i><span><span data-bn="স্বাস্থ্য বাতায়ন" data-en="Health helpline">স্বাস্থ্য বাতায়ন</span><br><b data-bn="১৬২৬৩" data-en="16263">১৬২৬৩</b></span></a>
+    <a class="site" href="tel:109" style="--c:#b3261e"><i aria-hidden="true">📞</i><span><span data-bn="নারী ও শিশু নির্যাতন প্রতিরোধ" data-en="Violence against women and children">নারী ও শিশু নির্যাতন প্রতিরোধ</span><br><b data-bn="১০৯" data-en="109">১০৯</b></span></a>
+    <a class="site" href="tel:333" style="--c:#b3261e"><i aria-hidden="true">📞</i><span><span data-bn="সরকারি তথ্য ও সেবা" data-en="Government information">সরকারি তথ্য ও সেবা</span><br><b data-bn="৩৩৩" data-en="333">৩৩৩</b></span></a>
+  </div>
+</section>
+
+<section class="live" id="govt">
+  <h2 class="section" data-bn="সরকারি ওয়েবসাইট" data-en="Government websites">সরকারি ওয়েবসাইট</h2>
+  <div class="sitegrid">
+    <a class="site" href="https://lalpur.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">উ</i><span data-bn="লালপুর উপজেলা" data-en="Lalpur Upazila">লালপুর উপজেলা</span></a>
+    <a class="site" href="https://arbabup.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">ইউ</i><span data-bn="আড়বাব ইউনিয়ন পরিষদ" data-en="Arbab Union Parishad">আড়বাব ইউনিয়ন পরিষদ</span></a>
+    <a class="site" href="https://acl.lalpur.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">ভূ</i><span data-bn="উপজেলা ভূমি অফিস, লালপুর" data-en="AC Land Office, Lalpur">উপজেলা ভূমি অফিস, লালপুর</span></a>
+    <a class="site" href="https://ec.lalpur.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">নি</i><span data-bn="উপজেলা নির্বাচন অফিস, লালপুর" data-en="Upazila Election Office, Lalpur">উপজেলা নির্বাচন অফিস, লালপুর</span></a>
+    <a class="site" href="https://youth.lalpur.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">যু</i><span data-bn="উপজেলা যুব উন্নয়ন অফিস, লালপুর" data-en="Upazila Youth Development Office, Lalpur">উপজেলা যুব উন্নয়ন অফিস, লালপুর</span></a>
+    <a class="site" href="https://police.lalpur.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">পু</i><span data-bn="লালপুর থানা পুলিশ" data-en="Lalpur Police">লালপুর থানা পুলিশ</span></a>
+    <a class="site" href="https://fireservice.lalpur.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">ফা</i><span data-bn="ফায়ার সার্ভিস, লালপুর" data-en="Fire Service, Lalpur">ফায়ার সার্ভিস, লালপুর</span></a>
+    <a class="site" href="https://health.lalpur.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">স্বা</i><span data-bn="উপজেলা স্বাস্থ্য অফিস, লালপুর" data-en="Upazila Health Office, Lalpur">উপজেলা স্বাস্থ্য অফিস, লালপুর</span></a>
+    <a class="site" href="https://deo.lalpur.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">শি</i><span data-bn="উপজেলা শিক্ষা অফিস, লালপুর" data-en="Upazila Education Office, Lalpur">উপজেলা শিক্ষা অফিস, লালপুর</span></a>
+    <a class="site" href="https://nbsugarmills.natore.gov.bd/" target="_blank" rel="noopener" style="--c:#006a4e"><i aria-hidden="true">চি</i><span data-bn="নর্থ বেঙ্গল সুগার মিলস" data-en="North Bengal Sugar Mills">নর্থ বেঙ্গল সুগার মিলস</span></a>
+  </div>
+</section>
+
+<section class="live" id="jobs">
+  <h2 class="section" data-bn="চাকরি" data-en="Jobs">চাকরি</h2>
+  <div class="grid jobgrid">
+    <article class="card" style="--accent:#1d5fa8">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EBdjobs%3C/text%3E%3C/svg%3E" alt="Bdjobs"></div>
+      <div class="body">
+        <h3 data-bn="বিডিজবস" data-en="Bdjobs">বিডিজবস</h3>
+        <a class="btn" href="https://bdjobs.com/h/" target="_blank" rel="noopener" data-bn="চাকরি দেখুন" data-en="See jobs">চাকরি দেখুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#1d5fa8">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%231d5fa8%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EBrain%20Station%2023%3C/text%3E%3C/svg%3E" alt="Brain Station 23"></div>
+      <div class="body">
+        <h3>Brain Station 23</h3>
+        <p data-bn="সফটওয়্যার কোম্পানির চাকরির বিজ্ঞপ্তি।" data-en="Job openings at a software company.">সফটওয়্যার কোম্পানির চাকরির বিজ্ঞপ্তি।</p>
+        <a class="btn" href="https://brainstation-23.easy.jobs/" target="_blank" rel="noopener" data-bn="চাকরি দেখুন" data-en="See jobs">চাকরি দেখুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#5b3f99">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%235b3f99%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EweDevs%3C/text%3E%3C/svg%3E" alt="weDevs"></div>
+      <div class="body">
+        <h3>weDevs</h3>
+        <p data-bn="পণ্যের কুপন ও অফার।" data-en="Product coupons and deals.">পণ্যের কুপন ও অফার।</p>
+        <a class="btn" href="https://wedevs.com/coupons/#deals" target="_blank" rel="noopener" data-bn="অফার দেখুন" data-en="See deals">অফার দেখুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#0b6e75">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%230b6e75%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EEasital%3C/text%3E%3C/svg%3E" alt="Easital"></div>
+      <div class="body">
+        <h3>Easital</h3>
+        <p data-bn="ক্যারিয়ার পেজ।" data-en="Careers page.">ক্যারিয়ার পেজ।</p>
+        <a class="btn" href="https://easital.com/career" target="_blank" rel="noopener" data-bn="চাকরি দেখুন" data-en="See jobs">চাকরি দেখুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#14532d">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%2314532d%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EWPDeveloper%3C/text%3E%3C/svg%3E" alt="WPDeveloper"></div>
+      <div class="body">
+        <h3>WPDeveloper</h3>
+        <p data-bn="চাকরির বিজ্ঞপ্তি।" data-en="Job openings.">চাকরির বিজ্ঞপ্তি।</p>
+        <a class="btn" href="https://wpdeveloper.com/jobs/" target="_blank" rel="noopener" data-bn="চাকরি দেখুন" data-en="See jobs">চাকরি দেখুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#8a3b12">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%238a3b12%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EOllyo%3C/text%3E%3C/svg%3E" alt="Ollyo"></div>
+      <div class="body">
+        <h3>Ollyo</h3>
+        <p data-bn="কোম্পানির ওয়েবসাইট।" data-en="Company website.">কোম্পানির ওয়েবসাইট।</p>
+        <a class="btn" href="https://ollyo.com/" target="_blank" rel="noopener" data-bn="ওয়েবসাইট দেখুন" data-en="Visit website">ওয়েবসাইট দেখুন</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="live" id="newssites">
+  <h2 class="section" data-bn="সংবাদ ওয়েবসাইট" data-en="News websites">সংবাদ ওয়েবসাইট</h2>
+  <div class="webgrid">
+    <article class="webbox" style="--c:#c0261c">
+      <header><h3 data-bn="সময় সংবাদ" data-en="Somoy News">সময় সংবাদ</h3><a href="https://somoynews.com.bd/" target="_blank" rel="noopener" data-bn="নতুন ট্যাবে খুলুন ↗" data-en="Open in new tab ↗">নতুন ট্যাবে খুলুন ↗</a></header>
+      <iframe src="https://somoynews.com.bd/" title="Somoy News" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+    </article>
+    <article class="webbox" style="--c:#8a1c3b">
+      <header><h3 data-bn="নিউজ২৪" data-en="News24">নিউজ২৪</h3><a href="https://www.news24bd.tv/" target="_blank" rel="noopener" data-bn="নতুন ট্যাবে খুলুন ↗" data-en="Open in new tab ↗">নতুন ট্যাবে খুলুন ↗</a></header>
+      <iframe src="https://www.news24bd.tv/" title="News24" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+    </article>
+    <article class="webbox" style="--c:#a3202a">
+      <header><h3 data-bn="প্রথম আলো" data-en="Prothom Alo">প্রথম আলো</h3><a href="https://www.prothomalo.com/" target="_blank" rel="noopener" data-bn="নতুন ট্যাবে খুলুন ↗" data-en="Open in new tab ↗">নতুন ট্যাবে খুলুন ↗</a></header>
+      <iframe src="https://www.prothomalo.com/" title="Prothom Alo" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+    </article>
+  </div>
+  <div class="grid newsgrid">
+    <article class="card" style="--accent:#b3261e">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%23b3261e%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EJamuna%20TV%3C/text%3E%3C/svg%3E" alt="Jamuna TV"></div>
+      <div class="body">
+        <h3 data-bn="যমুনা টিভি" data-en="Jamuna TV">যমুনা টিভি</h3>
+        <a class="btn" href="https://www.jamuna.tv/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#1f4e79">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%231f4e79%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EIndependent%20TV%3C/text%3E%3C/svg%3E" alt="Independent TV"></div>
+      <div class="body">
+        <h3 data-bn="ইনডিপেনডেন্ট টিভি" data-en="Independent TV">ইনডিপেনডেন্ট টিভি</h3>
+        <a class="btn" href="https://www.itvbd.com/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#8f1d14">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%238f1d14%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EBBC%20Bangla%3C/text%3E%3C/svg%3E" alt="BBC Bangla"></div>
+      <div class="body">
+        <h3 data-bn="বিবিসি বাংলা" data-en="BBC Bangla">বিবিসি বাংলা</h3>
+        <a class="btn" href="https://www.bbc.com/bengali" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#14532d">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%2314532d%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EThe%20Daily%20Star%3C/text%3E%3C/svg%3E" alt="The Daily Star"></div>
+      <div class="body">
+        <h3 data-bn="দ্য ডেইলি স্টার" data-en="The Daily Star">দ্য ডেইলি স্টার</h3>
+        <a class="btn" href="https://www.thedailystar.net/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#111111">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%23111111%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EBBC%3C/text%3E%3C/svg%3E" alt="BBC"></div>
+      <div class="body">
+        <h3 data-bn="বিবিসি" data-en="BBC">বিবিসি</h3>
+        <a class="btn" href="https://www.bbc.com/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#cc0000">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%23cc0000%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3ECNN%3C/text%3E%3C/svg%3E" alt="CNN"></div>
+      <div class="body">
+        <h3 data-bn="সিএনএন" data-en="CNN">সিএনএন</h3>
+        <a class="btn" href="https://edition.cnn.com/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#9a5b0b">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%239a5b0b%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EAl%20Jazeera%3C/text%3E%3C/svg%3E" alt="Al Jazeera"></div>
+      <div class="body">
+        <h3 data-bn="আল জাজিরা" data-en="Al Jazeera">আল জাজিরা</h3>
+        <a class="btn" href="https://www.aljazeera.com/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+    <article class="card" style="--accent:#333f50">
+      <div class="media"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20160%20100%22%3E%3Crect%20width%3D%22160%22%20height%3D%22100%22%20fill%3D%22%23333f50%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%2210%22%20r%3D%2238%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2296%22%20r%3D%2228%22%20fill%3D%22%23fff%22%20opacity%3D%22.1%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2256%22%20fill%3D%22%23fff%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%3EABC%20Australia%3C/text%3E%3C/svg%3E" alt="ABC Australia"></div>
+      <div class="body">
+        <h3 data-bn="এবিসি অস্ট্রেলিয়া" data-en="ABC Australia">এবিসি অস্ট্রেলিয়া</h3>
+        <a class="btn" href="https://www.abc.net.au/" target="_blank" rel="noopener" data-bn="খবর পড়ুন" data-en="Read news">খবর পড়ুন</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="live" id="webcompanies">
+  <h2 class="section" data-bn="ওয়েব ডেভেলপমেন্ট কোম্পানি" data-en="Web development companies">ওয়েব ডেভেলপমেন্ট কোম্পানি</h2>
+  <p class="webnote" data-bn="কোম্পানির নামে চাপলে গুগলে খোঁজ খুলবে।" data-en="Tap a company to search for it on Google.">কোম্পানির নামে চাপলে গুগলে খোঁজ খুলবে।</p>
+  <div class="sitegrid">
+    <a class="site company" href="https://www.google.com/search?q=Brain+Station+23+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">1</i><span><b>Brain Station 23</b><small>Enterprise web apps, fintech, and ERP integrations.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=BJIT+Group+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">2</i><span><b>BJIT Group</b><small>Large-scale web development, outsourcing, and cybersecurity.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Enosis+Solutions+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">3</i><span><b>Enosis Solutions</b><small>Full-cycle software and web engineering.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=MicroDeft+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">4</i><span><b>MicroDeft</b><small>Web design, development, and e-commerce solutions.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Nascenia+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">5</i><span><b>Nascenia</b><small>Custom web, mobile, AI, and agile software development.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Dcastalia+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">6</i><span><b>Dcastalia</b><small>Custom web, e-commerce, UI/UX, and WordPress/WooCommerce.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Flyte+Solutions+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">7</i><span><b>Flyte Solutions</b><small>Custom software, MVP builds, and web engineering.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Musemind+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">8</i><span><b>Musemind</b><small>Product design, Webflow/Shopify builds, and web apps.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Tech+Point+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">9</i><span><b>Tech Point</b><small>UI/UX-focused web development, WordPress, and Laravel.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=TigerIT+Bangladesh+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">10</i><span><b>TigerIT Bangladesh</b><small>Enterprise and government-scale systems.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Magnito+Digital+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">11</i><span><b>Magnito Digital</b><small>Digital experiences and web platforms.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=DataSoft+Systems+Bangladesh+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">12</i><span><b>DataSoft Systems Bangladesh</b><small>Enterprise software and web systems.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=LEADS+Corporation+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">13</i><span><b>LEADS Corporation</b><small>IT services and enterprise platforms.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Cefalo+Bangladesh+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">14</i><span><b>Cefalo Bangladesh</b><small>Dedicated engineering teams and web products.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Dream71+Bangladesh+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">15</i><span><b>Dream71 Bangladesh</b><small>Custom applications and digital solutions.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Southtech+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">16</i><span><b>Southtech</b><small>Core banking, ERP, and web platforms.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Workspace+Infotech+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">17</i><span><b>Workspace Infotech</b><small>Offshore engineering and web development.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Kaz+Software+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">18</i><span><b>Kaz Software</b><small>Web applications and outsourcing.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=REVE+Systems+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">19</i><span><b>REVE Systems</b><small>Telecom, cloud, and web-based software.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=IBCS-PRIMAX+Software+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">20</i><span><b>IBCS-PRIMAX Software</b><small>Enterprise systems and web solutions.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Bit+Mascot+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">21</i><span><b>Bit Mascot</b><small>Web and digital product development.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Dynamic+Solution+Innovators+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">22</i><span><b>Dynamic Solution Innovators</b><small>Custom web and mobile engineering.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=iBOS+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">23</i><span><b>iBOS</b><small>Business software and web applications.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=JoomShaper+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">24</i><span><b>JoomShaper</b><small>CMS templates, extensions, and web tools.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Mediasoft+Data+Systems+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">25</i><span><b>Mediasoft Data Systems</b><small>Software and web engineering.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=SELISE+Digital+Platforms+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">26</i><span><b>SELISE Digital Platforms</b><small>Enterprise digital platforms.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=SSD-TECH+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">27</i><span><b>SSD-TECH</b><small>Digital services and platforms.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=eGeneration+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">28</i><span><b>eGeneration</b><small>IT consulting and systems integration.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Genex+Infosys+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">29</i><span><b>Genex Infosys</b><small>Managed IT and digital operations.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Riseup+Labs+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">30</i><span><b>Riseup Labs</b><small>Web, game, and interactive development.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Battery+Low+Interactive+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">31</i><span><b>Battery Low Interactive</b><small>Interactive web and digital campaigns.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Synesis+IT+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">32</i><span><b>Synesis IT</b><small>Public and enterprise digital platforms.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=W3+Engineers+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">33</i><span><b>W3 Engineers</b><small>Web and mobile engineering.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=OnnoRokom+Software+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">34</i><span><b>OnnoRokom Software</b><small>Business software and web tools.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Dev+Monks+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">35</i><span><b>Dev Monks</b><small>AI-assisted product and web engineering.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=TARGETIV+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">36</i><span><b>TARGETIV</b><small>White-label WordPress development.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Xceed+Bangladesh+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">37</i><span><b>Xceed Bangladesh</b><small>Web design and software development (Chattogram).</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Golden+Info+Systems+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">38</i><span><b>Golden Info Systems</b><small>Full-stack web, mobile, and ERP.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Design+Monks+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">39</i><span><b>Design Monks</b><small>Design-led web development.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Datazo+InfoTech+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">40</i><span><b>Datazo InfoTech</b><small>Web, software, and AI services.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Red+Sparrow+Digital+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">41</i><span><b>Red Sparrow Digital</b><small>Healthcare and consumer websites.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Zaman+IT+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">42</i><span><b>Zaman IT</b><small>WordPress and small-business sites.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Roopokar+Bangladesh+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">43</i><span><b>Roopokar Bangladesh</b><small>WordPress and SMB digital work.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=VISER+X+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">44</i><span><b>VISER X</b><small>Mid-size SaaS and web development.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Wavespace+Digital+Agency+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">45</i><span><b>Wavespace Digital Agency</b><small>Web and digital design.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Devxhub+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">46</i><span><b>Devxhub</b><small>Web and software delivery.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=LeadSoft+Bangladesh+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">47</i><span><b>LeadSoft Bangladesh</b><small>Enterprise web and software.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Creative+Tech+Park+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">48</i><span><b>Creative Tech Park</b><small>Web and software projects.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Nogor+Solutions+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">49</i><span><b>Nogor Solutions</b><small>E-commerce and customized web apps.</small></span></a>
+    <a class="site company" href="https://www.google.com/search?q=Glossy+IT+Bangladesh+software+company" target="_blank" rel="noopener" style="--c:#105c63"><i aria-hidden="true">50</i><span><b>Glossy IT</b><small>WordPress, Shopify, Laravel, and maintenance.</small></span></a>
+  </div>
+</section>
+
+<footer>
+  <nav aria-label="ফুটার মেনু"><ul><li><a href="#">হোম</a></li><li><a href="https://kachua-karigorpara.github.io/youth-organization/" target="_blank" rel="noopener">যুব সংঘ</a></li><li><a href="https://kachua-karigorpara.github.io/mosque-donation-fund/" target="_blank" rel="noopener">মসজিদ তহবিল</a></li><li><a href="https://kachua-karigorpara.github.io/weather/?lang=bn" target="_blank" rel="noopener">আবহাওয়া</a></li><li><a href="https://kachua-karigorpara.github.io/nasir-uddin/" target="_blank" rel="noopener">সভাপতি</a></li><li><a href="https://kachua-karigorpara.github.io/majnul-haque/" target="_blank" rel="noopener">পেশ ইমাম</a></li><li><a href="#learn">শিক্ষা</a></li><li><a href="https://kachua-karigorpara.github.io/eidgah/" target="_blank" rel="noopener">ঈদগাহ</a></li><li><a href="https://kachua-karigorpara.github.io/koborstan/" target="_blank" rel="noopener">কবরস্থান</a></li><li><a href="https://kachua-karigorpara.github.io/village/" target="_blank" rel="noopener">গ্রাম</a></li><li><a href="https://kachua-karigorpara.github.io/ariful/" target="_blank" rel="noopener">আরিফুল ইসলাম</a></li><li><a href="https://kachua-karigorpara.github.io/furkan/" target="_blank" rel="noopener">মাহামুদা ট্রেডার্স</a></li></ul></nav>
+  <p>© <span id="year"></span> কচুয়া কারিগর পাড়া</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
